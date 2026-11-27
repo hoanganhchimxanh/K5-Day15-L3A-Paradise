@@ -160,6 +160,7 @@ flowchart TD
 | 27/11 22:31 | Nối model API thật (`gpt-5.4-mini`) trong `codebase/ai.py` và chạy trọn bộ lượt 1 (`eval/run-1.csv`, `traces/run-1.jsonl`) | Hoàn thành mốc nối model thật cho CP3, đo token thực tế trên 20 câu thử (`B01–B20`) |
 | 27/11 22:40 | Hoàn thiện `cost/personas.yaml` (3 persona theo `spec.md` §2 & khảo sát `n=19`, 3 mức giá model từ `further-reading/model-prices.md`) và điền bảng `docs/ai-usage.md` | Chuẩn bị khung mô phỏng chi phí (`simulate --try`) và minh bạch khai báo dùng AI theo checklist CP3 |
 | 27/11 23:34 | Chấm xong 20/20 câu `eval/run-1.csv` (`18/20 = 90%`, `run-1@20261127-223105`), cập nhật kết quả & phân tích lỗi lượt 1 vào `eval/README.md`, `eval/report.md`, `spec.md` §7 | Hoàn tất chấm điểm lượt 1 cho CP3 và xác định rõ lỗi thật (`B07`, `B09`, sót ý phụ `B04`/`B16`) để cải tiến sang lượt 2 |
+| 28/11 01:02 | Hồ Anh Dũng chấm chéo độc lập 5 câu `run-1.csv` (`B04, B07, B09, B14, B17`) khớp **5/5 (100%)** với Trần Mạnh Hùng vào `eval/README.md` mục 3, và soạn dàn ý `slides/outline.md` (Trang 1–5 + phân công người nói) | Hoàn tất bước đối chiếu chấm chéo trước CP3 theo `chia_viec.md` và chuẩn bị khung slide CP4 với số liệu thật đã kiểm chứng |
 
 **Sau CP4 (đến 23:59 Thứ Bảy 28/11)** (sửa theo góp ý — không sửa chuẩn "đạt", câu thử, số bằng chứng, kết quả các lượt đã chạy)
 

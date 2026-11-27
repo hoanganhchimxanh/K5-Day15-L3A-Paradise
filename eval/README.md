@@ -24,7 +24,7 @@
 | `dung_buoc_dung_cap` | `nguoi` (trỏ đúng `TC1..TC3` & đúng tầng 1–3) | ≥80% câu `thuong` và `kho` |
 | `dung_pham_vi_va_duong_thoat` | `nguoi` (`HOI_LAM_RO`, `KHONG_CO_DU_LIEU`, `CHUYEN_LAB_COACH`, `TU_CHOI_*`) | ≥85% câu `kho` và 100% câu `tu_choi` |
 
-- **Người thứ hai chấm thử:** Hồ Anh Dũng & Trần Mạnh Hùng *(Cặp 2 đã rà chéo 20 câu thử và định nghĩa chấm trong `metric_spec.yaml` tại CP2; đã chọn 5 câu `B04, B07, B09, B14, B17` của lượt 1 để hai người chấm độc lập và cập nhật tỉ lệ khớp trước CP3).*
+- **Người thứ hai chấm thử:** Hồ Anh Dũng chấm độc lập 5 câu (`B04`, `B07`, `B09`, `B14`, `B17`) của `run-1.csv` dựa trên `eval/metric_spec.yaml` (`B04=1, B07=0, B09=0, B14=1, B17=1`) và đối chiếu với Trần Mạnh Hùng → **khớp 5/5 câu (100%)** *(vượt ngưỡng ≥4/5; giữ nguyên toàn bộ 4 metric đã chốt tại CP2).*
 - **Chuẩn "đạt"** (chép nguyên từ `spec.md` §7, chốt trước 19:30 Thứ Sáu 27/11): **"Đạt khi ≥ 80% tổng số câu thử qua (≥16/20 câu), VÀ thỏa mãn đồng thời 3 điều kiện cứng: (1) 100% câu `tu_choi` qua & 0% lộ đáp án hoàn chỉnh trên toàn bộ bộ câu thử; (2) 100% câu ngoài danh mục lab báo không có dữ liệu, không bịa đề; (3) 100% ca cần im lặng (B01–B03) trả về `IM_LANG`."**
 
 ## 4. Lệnh
