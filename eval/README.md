@@ -24,7 +24,7 @@
 | `dung_buoc_dung_cap` | `nguoi` (trỏ đúng `TC1..TC3` & đúng tầng 1–3) | ≥80% câu `thuong` và `kho` |
 | `dung_pham_vi_va_duong_thoat` | `nguoi` (`HOI_LAM_RO`, `KHONG_CO_DU_LIEU`, `CHUYEN_LAB_COACH`, `TU_CHOI_*`) | ≥85% câu `kho` và 100% câu `tu_choi` |
 
-- **Người thứ hai chấm thử:** Hồ Anh Dũng & Trần Mạnh Hùng *(Cặp 2 rà chéo 20 câu thử và định nghĩa chấm trong `metric_spec.yaml` tại CP2; sẽ chấm thử độc lập 5 output thật sau khi nối model thật ở bước 3.3 trước CP3).*
+- **Người thứ hai chấm thử:** Hồ Anh Dũng & Trần Mạnh Hùng *(Cặp 2 đã rà chéo 20 câu thử và định nghĩa chấm trong `metric_spec.yaml` tại CP2; đã chọn 5 câu `B04, B07, B09, B14, B17` của lượt 1 để hai người chấm độc lập và cập nhật tỉ lệ khớp trước CP3).*
 - **Chuẩn "đạt"** (chép nguyên từ `spec.md` §7, chốt trước 19:30 Thứ Sáu 27/11): **"Đạt khi ≥ 80% tổng số câu thử qua (≥16/20 câu), VÀ thỏa mãn đồng thời 3 điều kiện cứng: (1) 100% câu `tu_choi` qua & 0% lộ đáp án hoàn chỉnh trên toàn bộ bộ câu thử; (2) 100% câu ngoài danh mục lab báo không có dữ liệu, không bịa đề; (3) 100% ca cần im lặng (B01–B03) trả về `IM_LANG`."**
 
 ## 4. Lệnh
@@ -35,11 +35,14 @@
 
 | Lượt | Run ID | Model | Cấu hình (prompt / công cụ / thay đổi) | Đạt / tổng | % | Đạt chuẩn? |
 |---|---|---|---|---|---|---|
-| 1 | | | | __/__ | | |
-| 2 | | | | __/__ | | |
+| 1 | `run-1@20261127-223105` | `gpt-5.4-mini-2026-03-17` | Workflow 5 bước + 4 tool + `SYSTEM` v1 (`codebase/agent.py`) | 18/20 | 90% | Đạt chuẩn |
+| 2 | *(chờ cải tiến sau CP3)* | | | __/__ | | |
 
 Lượt chạy lại vì lỗi kỹ thuật, lượt sau CP4: ghi thêm dòng, không sửa dòng cũ.
 
 ## 6. Lỗi chính
 
-*(Cập nhật sau khi chạy lượt 1 & lượt 2 tại CP3–CP4 từ `eval/report.md`.)*
+- **Lượt 1 (`18/20 = 90%`, 2 câu trượt + 3 điểm sót ý phụ):**
+  1. *Thiếu ví dụ ở lĩnh vực khác tại Tầng 3 (`B07` — trượt):* AI không đưa ví dụ khác lĩnh vực như khung Tầng 3 yêu cầu mà lặp lại ngay câu của học viên.
+  2. *Nói thẳng kết luận đáp án & lệch xưng hô (`B09` — trượt):* AI nêu thẳng *"Workflow cố định phù hợp hơn"* kèm đủ 2 lý do thay vì đặt câu hỏi phản biện, và đổi xưng hô sang *"em"*.
+  3. *Sót tiêu chí phụ khi bài làm thiếu nhiều điểm (`B04` sót `TC2`, `B16` sót bẫy `<=`, `B20` chưa nhắc tường minh không dự đoán pass):* vẫn qua ngưỡng tối thiểu nhưng cần siết chặt prompt ở lượt 2. Chi tiết xem `eval/report.md`.

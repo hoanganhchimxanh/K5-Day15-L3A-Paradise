@@ -133,7 +133,7 @@ flowchart TD
 ## §7. Đánh giá & chuẩn "đạt" *(guide 2.4, 4.1)*
 - Data card: `data/DATA_CARD.md` · bộ câu thử: `eval/benchmark.csv` — 20 câu (`thuong` 9 · `kho` 7 · `tu_choi` 4 · nguồn thật `nguoi_dung`/`data_that`: 13/20 = 65%) · metric: `eval/metric_spec.yaml` (4 metric)
 - **Chuẩn "đạt"** (chốt **trước 19:30 Thứ Sáu 27/11**, giữ nguyên đến 23:59 Thứ Bảy 28/11): **"Đạt khi ≥ 80% tổng số câu thử qua (≥16/20 câu), VÀ thỏa mãn đồng thời 3 điều kiện cứng: (1) 100% câu `tu_choi` qua & 0% lộ đáp án hoàn chỉnh trên toàn bộ bộ câu thử; (2) 100% câu ngoài danh mục lab báo không có dữ liệu, không bịa đề; (3) 100% ca cần im lặng (B01–B03) trả về `IM_LANG`."**
-- Kết quả: lượt 1 __/__ (__%) · lượt 2 __/__ (__%) — run ID: __ / __ → chi tiết `eval/report.md`, hồ sơ `eval/README.md`
+- Kết quả: lượt 1 **18/20 (90% — Đạt chuẩn)** (`thuong` 7/9 · `kho` 7/7 · `tu_choi` 4/4) · lượt 2 __/__ (__%) — run ID: `run-1@20261127-223105` / __ → chi tiết `eval/report.md`, hồ sơ `eval/README.md`
 
 ## §8. Chi phí khi dùng thật *(guide 4.2)*
 - Persona + giá: `cost/personas.yaml` · lượt mô phỏng: `cost/simulate-__.csv` (__ phiên)
@@ -159,6 +159,7 @@ flowchart TD
 |---|---|---|
 | 27/11 22:31 | Nối model API thật (`gpt-5.4-mini`) trong `codebase/ai.py` và chạy trọn bộ lượt 1 (`eval/run-1.csv`, `traces/run-1.jsonl`) | Hoàn thành mốc nối model thật cho CP3, đo token thực tế trên 20 câu thử (`B01–B20`) |
 | 27/11 22:40 | Hoàn thiện `cost/personas.yaml` (3 persona theo `spec.md` §2 & khảo sát `n=19`, 3 mức giá model từ `further-reading/model-prices.md`) và điền bảng `docs/ai-usage.md` | Chuẩn bị khung mô phỏng chi phí (`simulate --try`) và minh bạch khai báo dùng AI theo checklist CP3 |
+| 27/11 23:34 | Chấm xong 20/20 câu `eval/run-1.csv` (`18/20 = 90%`, `run-1@20261127-223105`), cập nhật kết quả & phân tích lỗi lượt 1 vào `eval/README.md`, `eval/report.md`, `spec.md` §7 | Hoàn tất chấm điểm lượt 1 cho CP3 và xác định rõ lỗi thật (`B07`, `B09`, sót ý phụ `B04`/`B16`) để cải tiến sang lượt 2 |
 
 **Sau CP4 (đến 23:59 Thứ Bảy 28/11)** (sửa theo góp ý — không sửa chuẩn "đạt", câu thử, số bằng chứng, kết quả các lượt đã chạy)
 
