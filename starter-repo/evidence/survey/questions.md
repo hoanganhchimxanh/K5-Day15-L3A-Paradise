@@ -1,7 +1,7 @@
 # Bộ 8 câu khảo sát — Trải nghiệm làm Mini Lab trên Pre-class (Nhóm Paradise · Track A)
 
-> - **Kênh đã gửi:** *(điền khi gửi, vd: Discord lớp L3A / nhóm Zalo lớp L3)*
-> - **Thời gian mở – chốt:** *(điền giờ mở và giờ chốt, vd: 17:15 – 19:00 ngày 27/11/2026)*
+> - **Kênh đã gửi:** Nhóm lớp L3A (Discord / Zalo lớp)
+> - **Thời gian mở – chốt:** 27/11/2026 · 17:16 – 18:24 (thu được 20 phản hồi: 19 HV L3A + 1 Lab Coach)
 > - **Mục tiêu mẫu:** ≥20 học viên L3 ngoài nhóm. Không thu tên, email hay mã học viên (trừ câu 8 tùy chọn).
 > - **Nguyên tắc:** Chỉ hỏi hành vi **đã xảy ra** trong 2–3 tuần qua, không hỏi "có thích/có muốn tính năng AI không".
 
