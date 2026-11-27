@@ -1,29 +1,28 @@
-# Bộ câu hỏi khảo sát — Trải nghiệm làm Mini Lab (Nhóm Paradise · Track A)
+# Bộ 8 câu khảo sát — Trải nghiệm làm Mini Lab trên Pre-class (Nhóm Paradise · Track A)
 
-- **Mục đích:** Kiểm chứng hành vi thực tế của học viên L3 khi gặp lỗi hoặc bí bước trong mini lab (pre-class / tại lớp), đối chiếu với số liệu `data/preclass/events.csv`.
-- **Đối tượng mục tiêu:** Học viên L3A / L3B (ngoài nhóm, mục tiêu ≥ 20 phản hồi).
-- **Kênh gửi:** *(nhóm điền sau khi gửi, vd: Discord kênh lớp L3A / nhóm lớp tại phòng H209–H210)*
-- **Thời gian mở / chốt:** *(nhóm điền giờ mở và giờ đóng form)*
-- **Bảo mật dữ liệu:** Tắt chế độ thu thập email trên Google Form; không thu họ tên, số điện thoại, mã học viên.
+> - **Kênh đã gửi:** *(điền khi gửi, vd: Discord lớp L3A / nhóm Zalo lớp L3)*
+> - **Thời gian mở – chốt:** *(điền giờ mở và giờ chốt, vd: 17:15 – 19:00 ngày 27/11/2026)*
+> - **Mục tiêu mẫu:** ≥20 học viên L3 ngoài nhóm. Không thu tên, email hay mã học viên (trừ câu 8 tùy chọn).
+> - **Nguyên tắc:** Chỉ hỏi hành vi **đã xảy ra** trong 2–3 tuần qua, không hỏi "có thích/có muốn tính năng AI không".
 
 ---
 
 ## Tiêu đề & mô tả đầu Google Form
 
-**Tiêu đề:** Khảo sát nhanh (1–2 phút): Trải nghiệm khi làm Mini Lab (Pre-class & Tại lớp) — AI20K L3  
-**Mô tả:** Chào các bạn, nhóm Paradise (L3A) đang tìm hiểu những vướng mắc thực tế khi học viên làm bài thực hành mini lab để phục vụ bài Mini Hackathon. Khảo sát hoàn toàn ẩn danh, chỉ hỏi về trải nghiệm đã xảy ra của bạn. Cảm ơn bạn đã dành 1–2 phút hỗ trợ nhóm!
+- **Tiêu đề:** Khảo sát nhanh (1–2 phút): Trải nghiệm làm Mini Lab trên Pre-class L3
+- **Mô tả:** Nhóm mình đang tìm hiểu những vướng mắc thật khi tự làm bài thực hành (mini lab) trên trang pre-class trước giờ học. Khảo sát hoàn toàn ẩn danh, chỉ hỏi trải nghiệm đã xảy ra gần đây của bạn. Cảm ơn bạn nhiều!
 
 ---
 
 ## Danh sách 8 câu hỏi
 
-| # | Câu hỏi | Kiểu trả lời | Các lựa chọn / Ghi chú |
+| # | Câu hỏi | Kiểu trả lời & Các lựa chọn | Mục đích kiểm chứng (Nội bộ nhóm) |
 |---|---|---|---|
-| **1** | Bạn hiện đang tham gia khoá AI20K với vai trò nào? | Chọn một *(Bắt buộc)* | • Học viên L3A<br>• Học viên L3B<br>• TA / Lab Coach / Giảng viên<br>• Khác |
-| **2** | Lần gần nhất bạn bị kẹt lỗi (code/thao tác) hoặc bí bước tiếp theo khi làm mini lab trên pre-class (hoặc lab tại lớp) là khi nào? | Chọn một *(Bắt buộc)* | • Hôm nay<br>• Trong tuần này<br>• Tuần trước<br>• Lâu hơn 2 tuần trước<br>• Chưa từng bị kẹt |
-| **3** | Trong 1 tuần học gần nhất, bạn gặp tình huống bị kẹt / bí bước khi làm mini lab khoảng bao nhiêu lần? | Chọn một *(Bắt buộc)* | • 0 lần<br>• 1–2 lần<br>• 3–5 lần<br>• Trên 5 lần |
-| **4** | Ở lần bị kẹt gần nhất đó, bạn đã xử lý bằng những cách nào? | Chọn nhiều *(Bắt buộc)* | • Tự đọc lại bài giảng / tự mò lỗi<br>• Dán lỗi hoặc đề bài sang công cụ ngoài (ChatGPT, Claude, Gemini…) để tìm cách làm<br>• Hỏi bạn cùng lớp hoặc nhắn hỏi trên Discord<br>• Hỏi trợ giảng ngay trên trang pre-class<br>• Bấm bỏ qua (skip) bài thực hành / bỏ dở sang phần khác<br>• Khác (Mục khác…) |
-| **5** | Lần bị kẹt đó khiến bạn tốn thêm khoảng bao nhiêu phút? | Chọn một *(Bắt buộc)* | • Dưới 5 phút<br>• 5–15 phút<br>• 15–30 phút<br>• Trên 30 phút |
-| **6** | Kết quả sau lần xử lý đó của bạn là gì? | Chọn một *(Bắt buộc)* | • Tự sửa được lỗi và hiểu rõ vì sao sai<br>• Chạy qua được bước lab nhờ chép lời giải/code mẫu nhưng vẫn chưa thật sự hiểu bản chất<br>• Làm dở dang hoặc bấm bỏ qua (skip) bài lab đó |
-| **7** | Điều gì khiến bạn khó chịu hoặc ngại nhất ở lần bị kẹt đó? Nếu nhớ, hãy kể ngắn gọn 1 bài mini lab / bước hoặc lỗi cụ thể bạn từng gặp. | Đoạn văn *(Bắt buộc)* | *(Gợi ý: "Ví dụ: ngại hỏi Discord vì sợ hỏi câu cơ bản, hoặc dán ChatGPT ra nguyên đoạn code dài nên chép xong vẫn mù mờ; bị kẹt ở bước viết system prompt / lỗi KeyError...")* |
-| **8** | *(Tuỳ chọn)* Bạn có sẵn lòng cho nhóm hỏi thêm 5–10 phút trực tiếp tại lớp để tìm hiểu kỹ hơn không? | Trả lời ngắn *(Không bắt buộc)* | Nếu đồng ý, bạn có thể để lại tên gọi ngắn / vị trí ngồi (không bắt buộc; sẽ xoá trước khi đưa vào repo). |
+| **1** | **Bạn hiện là:** | **Chọn một (Bắt buộc)**<br>• Học viên L3A<br>• Học viên L3B<br>• Lab coach / TA / Giảng viên<br>• Khác | Lọc đúng đối tượng người dùng chính (học viên L3). |
+| **2** | **Lần gần nhất bạn bị khựng lại / gặp lỗi hoặc không biết làm bước tiếp theo khi làm mini lab trên pre-class là khi nào?** | **Chọn một (Bắt buộc)**<br>• Hôm nay / trong tuần này<br>• Tuần trước<br>• Hơn 2 tuần trước<br>• Chưa từng bị kẹt khi làm mini lab | Xác nhận pain có thật và gần đây (Mom Test). |
+| **3** | **Trong 1 tuần học gần nhất, bạn gặp tình huống bị kẹt (phải dừng lâu, xoá đi viết lại nhiều lần hoặc nộp sai) ở bao nhiêu bước mini lab?** | **Chọn một (Bắt buộc)**<br>• 0 lần<br>• 1–2 lần<br>• 3–5 lần<br>• Trên 5 lần | Lấy tần suất/tháng cho công thức **Impact (R2)** và chia **Persona dùng ít/vừa/nhiều (R6)**. |
+| **4** | **Ở lần bị kẹt gần nhất đó, bạn đã xử lý như thế nào?** *(Có thể chọn nhiều)* | **Chọn nhiều (Bắt buộc)**<br>• Tự mò lại đề / tự sửa cho đến khi qua<br>• Dán sang công cụ ngoài (ChatGPT, Claude, Gemini...) để hỏi<br>• Bấm bỏ qua (Skip) hoặc đóng bài làm sau<br>• Nhắn hỏi vào khung trợ giảng ngay trên trang pre-class<br>• Nhắn hỏi trên Discord lớp / hỏi bạn bè<br>• Khác (tự điền) | Kiểm chứng giả thuyết R1: ít nhắn khung chat pre-class (14 lượt), dễ bấm skip (22,5%) hoặc mang ra ngoài. |
+| **5** | **Lần bị kẹt đó bạn tốn khoảng bao lâu trước khi qua bước (hoặc quyết định bỏ qua)?** | **Chọn một (Bắt buộc)**<br>• Dưới 5 phút<br>• 5–15 phút<br>• 15–30 phút<br>• Trên 30 phút | Lấy số phút tốn mỗi lần cho công thức **Impact (R2)**. |
+| **6** | **Nếu bạn đã từng mang bài sang công cụ ngoài hoặc bấm bỏ qua (Skip), kết quả sau lần đó với bạn là gì?** | **Chọn một (Bắt buộc)**<br>• Bỏ qua luôn, không quay lại làm nữa<br>• Chép đáp án cho xong bước nhưng vẫn chưa thực sự hiểu mình sai ở đâu<br>• Đọc giải thích ngoài xong tự hiểu và tự sửa lại được<br>• Mình tự giải quyết được, không skip cũng không dùng công cụ ngoài | Kiểm chứng **hậu quả** của pain trong Canvas dòng 3 (mất cơ hội tự hiểu / bỏ dở). |
+| **7** | **Khi đang tập trung làm bài trên trang pre-class mà có khung tin nhắn / gợi ý tự động bật lên (ví dụ từ bạn học AI hoặc trợ giảng), lần gần nhất bạn đã phản ứng thế nào?** | **Chọn một (Bắt buộc)**<br>• Lờ đi hoặc tắt ngay vì đang tập trung / thấy bị làm phiền<br>• Có liếc qua nhưng nội dung chưa trúng chỗ mình đang bí nên thôi<br>• Đọc thấy đúng chỗ đang vướng và có phản hồi lại<br>• Chưa từng thấy khung tin nhắn tự bật khi làm bài | Kiểm chứng giả thuyết **im lặng khi làm ổn** (`agent_message_shown` 13.975 lượt nhưng chỉ ~1,1% phản hồi). |
+| **8** | **Ở lần bị kẹt mini lab gần nhất, bạn vướng cụ thể ở bước nào và điều gì khiến bạn thấy khó chịu / ngại hỏi nhất?** *(1–2 câu ngắn)* | **Đoạn văn ngắn (Bắt buộc)** *(có thể ghi thêm: "Nếu sẵn sàng chia sẻ thêm 5–10 phút, bạn có thể để lại tên Discord ở cuối, không bắt buộc")* | Thu **≥5 trích dẫn nguyên văn (R1)** và **tình huống kẹt thật** để đưa vào `eval/benchmark.csv` (`source: nguoi_dung`). |
