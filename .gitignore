@@ -43,8 +43,3 @@ traces/simulate-try.jsonl
 traces/simulate-mock.jsonl
 traces/simulate-error.jsonl
 traces/simulate-stopped.jsonl
-
-# Kết quả chạy thử trong starter-repo
-starter-repo/eval/run-*.csv
-starter-repo/cost/simulate-*
-starter-repo/traces/
