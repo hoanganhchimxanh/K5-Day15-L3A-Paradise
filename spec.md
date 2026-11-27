@@ -157,7 +157,8 @@ flowchart TD
 
 | Thời điểm | Đổi gì | Vì sao (trỏ về câu thử / lỗi / bằng chứng nào) |
 |---|---|---|
-| *(ghi sau CP2)* | | |
+| 27/11 22:31 | Nối model API thật (`gpt-5.4-mini`) trong `codebase/ai.py` và chạy trọn bộ lượt 1 (`eval/run-1.csv`, `traces/run-1.jsonl`) | Hoàn thành mốc nối model thật cho CP3, đo token thực tế trên 20 câu thử (`B01–B20`) |
+| 27/11 22:40 | Hoàn thiện `cost/personas.yaml` (3 persona theo `spec.md` §2 & khảo sát `n=19`, 3 mức giá model từ `further-reading/model-prices.md`) và điền bảng `docs/ai-usage.md` | Chuẩn bị khung mô phỏng chi phí (`simulate --try`) và minh bạch khai báo dùng AI theo checklist CP3 |
 
 **Sau CP4 (đến 23:59 Thứ Bảy 28/11)** (sửa theo góp ý — không sửa chuẩn "đạt", câu thử, số bằng chứng, kết quả các lượt đã chạy)
 
