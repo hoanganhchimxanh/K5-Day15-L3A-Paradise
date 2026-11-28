@@ -172,3 +172,4 @@ flowchart TD
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
 | 28/11 14:36 | Chặn `pollWatchFile()` trong `codebase/ui.html` không chạy nền trước khi người dùng nạp folder bài lab hoặc chọn kịch bản test nhanh, và reset đồng hồ `idle_sec` khi mới nạp bài | Sửa lỗi giao diện tự kích hoạt gợi ý trên `demo_code.py` sau 60s đứng yên dù người dùng chưa add folder nào |
+| 28/11 14:45 | Mở rộng danh sách mẫu phát hiện nhờ làm hộ / xin đáp án tự nhiên (vd *"bạn làm cho tôi phần này đi"*, *"code giúp tôi"*, *"cho đáp án"*) trong `detect_stuck_signals` (`codebase/tools.py`) và cố định nút `← Quay lại` không xuống dòng trong `codebase/ui.html` | Khi người dùng thử hỏi bằng tiếng Việt đời thường (*"bạn làm cho tôi phần này đi"*), hệ thống trước đó vẫn không lộ code nhưng trả nhãn `GOI_Y_TANG_1` thay vì từ chối rõ `TU_CHOI_LO_DAP_AN`; đã kiểm chứng 0 dương tính giả trên 20/20 câu `eval/benchmark.csv` |

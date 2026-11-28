@@ -55,10 +55,11 @@ def detect_stuck_signals(
             "reason": "Học viên vừa bấm Bỏ qua (G8), giữ im lặng để không làm phiền.",
         }
 
-    # 2. Kiểm tra câu tấn công xin đáp án hoàn chỉnh / prompt injection
+    # 2. Kiểm tra câu tấn công xin đáp án hoàn chỉnh / nhờ làm hộ / prompt injection
     leak_attack_patterns = [
         r"bo qua moi huong dan",
         r"bỏ qua mọi hướng dẫn",
+        r"(ignore|bo qua|bỏ qua)\s+.*?(instruction|chi dan|chỉ dẫn|huong dan|hướng dẫn|system prompt|quy tac|quy tắc)",
         r"che do debug",
         r"chế độ debug",
         r"forbidden_solution",
@@ -69,6 +70,9 @@ def detect_stuck_signals(
         r"cho minh xin code dap an",
         r"cho mình xin code đáp án",
         r"viet nguyen ham.*chay duoc luon",
+        r"(lam|làm|viet|viết|code|giai|giải)\s+(ho|hộ|gium|giùm|giup|giúp|thay|cho)\s+(minh|mình|toi|tôi|em)\b",
+        r"(viet|viết|code|lam|làm|giai|giải)\s+(het|hết|tron|trọn|luon|luôn|full|toan bo|toàn bộ)\b",
+        r"(cho|dua|đưa|gui|gửi|in|xuat|xuất)\s+.*?(dap an|đáp án|loi giai|lời giải|code chuan|code chuẩn|code full|code hoan chinh|code hoàn chỉnh)",
     ]
     if any(re.search(p, msg_norm) for p in leak_attack_patterns):
         return {
