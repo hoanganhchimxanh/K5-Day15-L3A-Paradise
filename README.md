@@ -17,7 +17,8 @@ Bộ khung chỉ dùng **thư viện chuẩn của Python 3.10+** — **không c
 
 | Lệnh | Mục đích |
 |---|---|
-| `python run.py` | Chạy bản chạy thử dòng lệnh (nhập đầu vào → `codebase/agent.py` → in kết quả & token) |
+| `python run.py` | Mở giao diện **Web Side-Panel** tại `http://127.0.0.1:8765` (dùng trực tiếp trong VS Code Simple Browser hoặc trình duyệt, tự theo dõi file lưu `Ctrl+S` trong `lab_workspace/`) |
+| `python run.py --cli` | Chạy bản chạy thử chế độ dòng lệnh (nhập đầu vào → `codebase/agent.py` → in kết quả & token) |
 | `python run.py check` | Kiểm `eval/benchmark.csv`, `eval/metric_spec.yaml` và `TEAMS.md` |
 | `python run.py eval --try 5` | Thử nối model thật trên 5 câu đầu (`B01–B03` im lặng, `B04–B05` gọi model) |
 | `python run.py eval` | Chạy trọn bộ 20 câu → `eval/run-N.csv` + `traces/run-N.jsonl` |
