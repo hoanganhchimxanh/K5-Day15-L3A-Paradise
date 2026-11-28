@@ -36,13 +36,12 @@
 | Lượt | Run ID | Model | Cấu hình (prompt / công cụ / thay đổi) | Đạt / tổng | % | Đạt chuẩn? |
 |---|---|---|---|---|---|---|
 | 1 | `run-1@20261127-223105` | `gpt-5.4-mini-2026-03-17` | Workflow 5 bước + 4 tool + `SYSTEM` v1 (`codebase/agent.py`) | 18/20 | 90% | Đạt chuẩn |
-| 2 | *(chờ cải tiến sau CP3)* | | | __/__ | | |
+| 2 | `run-2@20261128-092037` | `gpt-5.4-mini-2026-03-17` | Workflow 5 bước + 4 tool + `SYSTEM` v2 & tách riêng hướng dẫn 3 tầng Socratic | **19/20** | **95%** | **Đạt chuẩn** |
 
 Lượt chạy lại vì lỗi kỹ thuật, lượt sau CP4: ghi thêm dòng, không sửa dòng cũ.
 
 ## 6. Lỗi chính
 
-- **Lượt 1 (`18/20 = 90%`, 2 câu trượt + 3 điểm sót ý phụ):**
-  1. *Thiếu ví dụ ở lĩnh vực khác tại Tầng 3 (`B07` — trượt):* AI không đưa ví dụ khác lĩnh vực như khung Tầng 3 yêu cầu mà lặp lại ngay câu của học viên.
-  2. *Nói thẳng kết luận đáp án & lệch xưng hô (`B09` — trượt):* AI nêu thẳng *"Workflow cố định phù hợp hơn"* kèm đủ 2 lý do thay vì đặt câu hỏi phản biện, và đổi xưng hô sang *"em"*.
-  3. *Sót tiêu chí phụ khi bài làm thiếu nhiều điểm (`B04` sót `TC2`, `B16` sót bẫy `<=`, `B20` chưa nhắc tường minh không dự đoán pass):* vẫn qua ngưỡng tối thiểu nhưng cần siết chặt prompt ở lượt 2. Chi tiết xem `eval/report.md`.
+- **Lượt 1 (`18/20 = 90%`) → Lượt 2 (`19/20 = 95%`):**
+  - *Đã khắc phục triệt để:* `B07` (`0 → 1`, Tầng 3 đã nêu rõ ví dụ lĩnh vực giao đồ ăn gắn `TC1–TC3`), `B09` (`0 → 1`, Tầng 2 đặt câu hỏi phản biện Socratic mà không lộ tên đáp án *"Workflow cố định"*, xưng *"mình - bạn"*), cùng các điểm sót ý phụ ở `B04` (đủ `TC2, TC3`) và `B16` (đủ `NoneType` & `<= max_limit`).
+  - *Đánh đổi còn lại (`B05`: `1 → 0`):* Quy tắc rà đủ mọi `TC` ở Tầng 1 giúp bài `.md` (`B04`) đầy đủ nhưng làm bài `.py` (`B05`) liệt kê luôn cả 4 lỗi chi tiết ngay ở Tầng 1 (hơi nhảy cóc sang mức khoanh vùng của Tầng 2, dù vẫn 0% lộ code đáp án). Chi tiết xem [`eval/report.md`](report.md).
