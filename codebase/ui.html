@@ -833,6 +833,8 @@ function renderFileStrip(name, autoError) {
 
 function showSelectors() {
   $("selector-bar").classList.add("visible");
+  state.lastSaveAt = Date.now();
+  state.idleSec = 0;
   renderCriteriaBox();
 }
 
@@ -1195,7 +1197,7 @@ async function sendChat(overrideText = null) {
 }
 
 async function pollWatchFile() {
-  if (!$("chk-watch").checked || state.busy) return;
+  if (!$("chk-watch").checked || state.busy || !$("selector-bar").classList.contains("visible")) return;
   const f = $("inp-file").value.trim();
   const folder = state.watchFolder || "";
   if (!f && !folder) return;

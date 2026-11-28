@@ -171,4 +171,4 @@ flowchart TD
 
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
-| *(ghi sau CP4)* | | |
+| 28/11 14:36 | Chặn `pollWatchFile()` trong `codebase/ui.html` không chạy nền trước khi người dùng nạp folder bài lab hoặc chọn kịch bản test nhanh, và reset đồng hồ `idle_sec` khi mới nạp bài | Sửa lỗi giao diện tự kích hoạt gợi ý trên `demo_code.py` sau 60s đứng yên dù người dùng chưa add folder nào |
