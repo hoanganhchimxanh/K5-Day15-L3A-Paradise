@@ -1078,6 +1078,10 @@ function renderMonitorResult(data, opts = { persist: true }) {
 async function callEvaluate(userMsg = "") {
   state.busy = true;
   $("monitor-stage").classList.add("loading");
+  if ($("btn-send")) {
+    $("btn-send").disabled = true;
+    $("btn-send").textContent = "Đang gọi...";
+  }
   try {
     const payload = {
       lab_key: state.labKey,
@@ -1099,6 +1103,7 @@ async function callEvaluate(userMsg = "") {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
     });
+    if (!res.ok) throw new Error(`Server trả lỗi HTTP ${res.status}`);
     const data = await res.json();
     if (data.watched_name) renderFileStrip(data.watched_name, data.watched_error);
     renderTrace(data.summary, data.events, data.label || "");
@@ -1106,6 +1111,10 @@ async function callEvaluate(userMsg = "") {
   } finally {
     state.busy = false;
     $("monitor-stage").classList.remove("loading");
+    if ($("btn-send")) {
+      $("btn-send").disabled = false;
+      $("btn-send").textContent = "Gửi";
+    }
   }
 }
 
@@ -1137,16 +1146,14 @@ function appendChatBubble(role, text, data = null) {
         .join("")}</div>`;
     }
     el.innerHTML = `
-      <span class="badge ${badgeClass(label)}">${escHtml(label)}</span>
+      <span class="badge ${badgeClass(label)}" title="${escHtml(label)}">${escHtml(friendlyBadge(label))}</span>
       <div class="card-body">${formatBody(body)}</div>
       ${chipsHtml}
-      <div class="msg-meta">${s.model_calls || 0} AI · ${s.tokens_in || 0}/${s.tokens_out || 0} tok</div>`;
+      <div class="msg-meta">${escHtml(label)} · ${s.model_calls || 0} AI · ${s.tokens_in || 0}/${s.tokens_out || 0} tok</div>`;
     el.querySelectorAll(".chat-pick-step").forEach((b) => {
       b.onclick = () => {
-        state.stepId = b.dataset.step;
-        $("sel-step").value = state.stepId;
-        updateTelemetryUI();
-        sendChat(`Mình đang làm bước ${state.stepId}, gợi ý giúp mình với`);
+        switchToStep(b.dataset.step);
+        sendChat(`Mình đang làm bước ${b.dataset.step}, gợi ý giúp mình với`);
       };
     });
     list.appendChild(el);
@@ -1161,10 +1168,30 @@ async function sendChat(overrideText = null) {
   if (overrideText === null) inp.value = "";
   state.dismissed = false;
   if (state.hintLevel === 0) state.hintLevel = 1;
+  saveCurrentStepState();
   updateTelemetryUI();
   appendChatBubble("user", msg);
-  const data = await callEvaluate(msg);
-  appendChatBubble("ai", "", data);
+
+  const list = $("chat-list");
+  const typing = document.createElement("div");
+  typing.className = "msg-ai";
+  typing.style.color = "var(--muted)";
+  typing.textContent = "⏳ AI đang suy nghĩ...";
+  list.appendChild(typing);
+  list.scrollTop = list.scrollHeight;
+
+  try {
+    const data = await callEvaluate(msg);
+    typing.remove();
+    appendChatBubble("ai", "", data);
+  } catch (e) {
+    typing.remove();
+    appendChatBubble("ai", "", {
+      label: "LOI_KET_NOI",
+      body: `Không nhận được phản hồi từ server AI (${e.message}). Hãy kiểm tra server 'python run.py' đang chạy hoặc bấm thử gửi lại.`,
+      summary: { model_calls: 0, tokens_in: 0, tokens_out: 0 },
+    });
+  }
 }
 
 async function pollWatchFile() {
